@@ -9,7 +9,7 @@ export interface Quick {
 
 export { getQuick, getAllQuick };
 
-// const Domain = 'moz.one'
+// const Domain = 'js1.click'
 const QuickList: Quick[] = [
   {
     qid: 1,
@@ -33,7 +33,7 @@ const QuickList: Quick[] = [
     description: "Vue3 CN",
     origin: "https://v3.cn.vuejs.org",
     sub: "v3c",
-    quick: "v3c.moz.one",
+    quick: "v3c.js1.click",
   },
   {
     qid: 4,
@@ -41,7 +41,7 @@ const QuickList: Quick[] = [
     description: "Jetbrains",
     origin: "https://www.jetbrains.com/",
     sub: "jet",
-    quick: "jet.moz.one",
+    quick: "jet.js1.click",
   },
   {
     qid: 5,
@@ -49,7 +49,7 @@ const QuickList: Quick[] = [
     description: "VSCode",
     origin: "https://code.visualstudio.com/",
     sub: "vsc",
-    quick: "vsc.moz.one",
+    quick: "vsc.js1.click",
   },
   {
     qid: 6,
@@ -57,7 +57,7 @@ const QuickList: Quick[] = [
     description: "Cloudflare dashboard",
     origin: "https://dash.cloudflare.com/",
     sub: "dash",
-    quick: "dash.moz.one",
+    quick: "dash.js1.click",
   },
   {
     qid: 7,
@@ -65,7 +65,7 @@ const QuickList: Quick[] = [
     description: "NS1 dashboard",
     origin: "https://my.nsone.net/",
     sub: "my",
-    quick: "my.moz.one",
+    quick: "my.js1.click",
   },
   {
     qid: 8,
@@ -73,7 +73,7 @@ const QuickList: Quick[] = [
     description: "ArvanCloud npanel",
     origin: "https://npanel.arvancloud.com/",
     sub: "npl",
-    quick: "npl.moz.one",
+    quick: "npl.js1.click",
   },
   {
     qid: 9,
@@ -81,7 +81,7 @@ const QuickList: Quick[] = [
     description: "Heroku login",
     origin: "https://id.heroku.com/login",
     sub: "id",
-    quick: "id.moz.one",
+    quick: "id.js1.click",
   },
   {
     qid: 10,
@@ -89,7 +89,7 @@ const QuickList: Quick[] = [
     description: "Netlify overview",
     origin: "https://app.netlify.com/",
     sub: "app",
-    quick: "app.moz.one",
+    quick: "app.js1.click",
   },
   {
     qid: 11,
@@ -97,7 +97,7 @@ const QuickList: Quick[] = [
     description: "aws console",
     origin: "http://console.aws.amazon.com",
     sub: "aws",
-    quick: "aws.moz.one",
+    quick: "aws.js1.click",
   },
   {
     qid: 12,
@@ -106,7 +106,7 @@ const QuickList: Quick[] = [
     origin:
       "https://portal.azure.com/#blade/Microsoft_Azure_Billing/FreeServicesBlade",
     sub: "azure",
-    quick: "azure.moz.one",
+    quick: "azure.js1.click",
   },
   {
     qid: 13,
@@ -114,7 +114,7 @@ const QuickList: Quick[] = [
     description: "GCP console",
     origin: "https://console.cloud.google.com/",
     sub: "gcp",
-    quick: "gcp.moz.one",
+    quick: "gcp.js1.click",
   },
   {
     qid: 14,
@@ -122,7 +122,7 @@ const QuickList: Quick[] = [
     description: "IBM Cloud",
     origin: "https://cloud.ibm.com/login",
     sub: "ibm",
-    quick: "ibm.moz.one",
+    quick: "ibm.js1.click",
   },
   {
     qid: 15,
@@ -138,7 +138,7 @@ const QuickList: Quick[] = [
     description: "Sololearn",
     origin: "https://www.sololearn.com/",
     sub: "solo",
-    quick: "solo.moz.one",
+    quick: "solo.js1.click",
   },
   {
     qid: 17,
@@ -146,7 +146,7 @@ const QuickList: Quick[] = [
     description: "MDN documentation",
     origin: "https://developer.mozilla.org/en-US/docs/Web",
     sub: "mdn",
-    quick: "mdn.moz.one",
+    quick: "mdn.js1.click",
   },
   {
     qid: 18,
@@ -154,7 +154,7 @@ const QuickList: Quick[] = [
     description: "golang doc",
     origin: "https://golang.org/doc/",
     sub: "godoc",
-    quick: "godoc.moz.one",
+    quick: "godoc.js1.click",
   },
   {
     qid: 19,
@@ -162,7 +162,7 @@ const QuickList: Quick[] = [
     description: "Tailwind CSS",
     origin: "https://tailwindcss.com/",
     sub: "tcss",
-    quick: "tcss.moz.one",
+    quick: "tcss.js1.click",
   },
   {
     qid: 20,
@@ -170,7 +170,7 @@ const QuickList: Quick[] = [
     description: "IBM developer",
     origin: "https://developer.ibm.com/technologies/",
     sub: "dev",
-    quick: "dev.moz.one",
+    quick: "dev.js1.click",
   },
   {
     qid: 21,
@@ -186,7 +186,7 @@ const QuickList: Quick[] = [
     description: "freshping",
     origin: "https://www.freshworks.com/website-monitoring/",
     sub: "fresh",
-    quick: "fresh.moz.one",
+    quick: "fresh.js1.click",
   },
   {
     qid: 23,
@@ -210,7 +210,7 @@ const QuickList: Quick[] = [
     description: "Bitbucket",
     origin: "https://bitbucket.org/",
     sub: "bit",
-    quick: "bit.moz.one",
+    quick: "bit.js1.click",
   },
   {
     qid: 26,
@@ -218,7 +218,7 @@ const QuickList: Quick[] = [
     description: "vite js",
     origin: "https://vitejs.dev/",
     sub: "vite",
-    quick: "vite.moz.one",
+    quick: "vite.js1.click",
   },
   {
     qid: 27,
@@ -226,7 +226,7 @@ const QuickList: Quick[] = [
     description: "nuxt js",
     origin: "https://nuxtjs.org/",
     sub: "nuxt",
-    quick: "nuxt.moz.one",
+    quick: "nuxt.js1.click",
   },
   {
     qid: 28,
@@ -234,7 +234,7 @@ const QuickList: Quick[] = [
     description: "fastly",
     origin: "https://manage.fastly.com/services/all",
     sub: "fastly",
-    quick: "fastly.moz.one",
+    quick: "fastly.js1.click",
   },
   {
     qid: 29,

@@ -1,7 +1,7 @@
 <template>
   <!--  <iframe src="https://time.is/zh/just" title=""></iframe>-->
   <div class="Logo">
-    <div class="title">moz.one</div>
+    <div class="title">js1.click</div>
     <div id="cShell">
       <p id="clock"></p>
     </div>

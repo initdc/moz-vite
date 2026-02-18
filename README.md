@@ -1,8 +1,8 @@
-# moz.one
+# js1.click
 
 > A site navigation with subdomain redirect.
 
-The website source code for moz.one
+The website source code for js1.click
 
 > Backend service
 
